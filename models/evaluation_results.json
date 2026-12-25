@@ -1,0 +1,22 @@
+{
+  "_source": "Evaluation results from notebooks 03, 04, and 06 on the 20% test split and 267 held-out users.",
+  "rating_prediction": [
+    {"method": "Global mean", "RMSE": 1.0381, "MAE": 0.8233},
+    {"method": "Global baseline", "RMSE": 0.8974, "MAE": 0.6860},
+    {"method": "User-user CF", "RMSE": 0.8735, "MAE": 0.6641},
+    {"method": "Item-item CF", "RMSE": 0.8864, "MAE": 0.6719},
+    {"method": "Item-item CF + baseline", "RMSE": 0.8616, "MAE": 0.6556},
+    {"method": "Matrix factorization", "RMSE": 0.8442, "MAE": null}
+  ],
+  "top_10": [
+    {"method": "Popularity", "Precision@10": 0.118, "Recall@10": 0.090, "Coverage %": 1.979, "Diversity": 0.743},
+    {"method": "Group popularity", "Precision@10": 0.110, "Recall@10": 0.084, "Coverage %": 4.479, "Diversity": 0.751},
+    {"method": "Content-based", "Precision@10": 0.013, "Recall@10": 0.008, "Coverage %": 29.427, "Diversity": 0.216},
+    {"method": "Item-item CF", "Precision@10": 0.166, "Recall@10": 0.148, "Coverage %": 14.896, "Diversity": 0.794},
+    {"method": "Matrix factorization", "Precision@10": 0.038, "Recall@10": 0.020, "Coverage %": 11.979, "Diversity": 0.754},
+    {"method": "Hybrid (final)", "Precision@10": 0.184, "Recall@10": 0.164, "Coverage %": 12.031, "Diversity": 0.774}
+  ],
+  "k_neighbours": [
+    {"k": 5, "RMSE": 0.885}, {"k": 10, "RMSE": 0.8669}, {"k": 20, "RMSE": 0.8616}, {"k": 40, "RMSE": 0.8607}, {"k": 80, "RMSE": 0.8621}
+  ]
+}
